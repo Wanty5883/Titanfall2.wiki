@@ -25,7 +25,7 @@ After the extraction is complete, open the folder where you extracted your files
 
 ## How to repack VPK files proprely ?
 Open the Titanfall VPK Tool and you have to open the repacker tool, you have 2 way to do that, click on the *`Repack VPK`* icon, or go in *`Tools > Repacker`*. Once the tool opened, give as first directory your extracted folder
-> e.g. C:\Users\YourSessionName\Documents\Titanfall 2 Modding\Extracted\englishclient_mp_common.bsp.pak000_dir.vpk
+> e.g. C:\Users\YourSessionName\Documents\Titanfall_2_Modding\Extracted\englishclient_mp_common.bsp.pak000_dir.vpk
 
 Then the second directory to give is your ouput, mean where repack file will go. I would recommend that to be simple
 > C:\Users\YourSessionName\Documents\Titanfall 2 Modding\Repack\
