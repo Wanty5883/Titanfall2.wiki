@@ -2,5 +2,6 @@
 
 * [**Modding**](https://github.com/Wanty5883/Titanfall2/wiki/Modding)
   * [General Info](https://github.com/Wanty5883/Titanfall2/wiki/General-Info)
+  * [Weapon config files](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-files)
     * [Crosshair](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair)
-    * [Color](https://github.com/Wanty5883/Titanfall2/wiki/Color)
+  * [Color](https://github.com/Wanty5883/Titanfall2/wiki/Color)
