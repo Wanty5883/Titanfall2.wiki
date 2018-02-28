@@ -34,6 +34,8 @@ For editing charge rifle, go to this location
 Open the file _`defender_charge.vmt`_ and find the line _`$layercolor2`_.
 
 You can change this value to any color.
+### Charge Rifle example
+[Here](https://gfycat.com/SomberUnrulyCricket) little example.
 ## Northstar Railgun
 For editing Northstar railgun, go to both this location.
 
@@ -44,7 +46,8 @@ For editing Northstar railgun, go to both this location.
 Open the files _`titan_sniper_rifle_fx.vmt`_ and ``titan_sniper_charge_fx.vmt``  and find the line _`$layercolor2`_
 
 You can change this value to any color.
-
+### Northstar Railgun example
+[Here](https://gfycat.com/UnlawfulCompetentFairybluebird) a little example
 # Repacking
 [How to repack VPK files proprely ?](https://github.com/Wanty5883/Titanfall2/wiki/General-Info#how-to-repack-vpk-files-proprely-)
 
