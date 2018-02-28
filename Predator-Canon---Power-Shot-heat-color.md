@@ -15,7 +15,7 @@ Now that these files have been backed up and everything installed. Navigate to y
 
 [How to extract VPK's properly ?](https://github.com/Wanty5883/Titanfall2/wiki/General-Info#how-to-extract-vpks-properly-)
 # Editing
-For editing the Sword Block FX color, go to this directory:
+For editing the Power Shot heat color, go to this directory:
 > materials\models\fx
 
 Open the file _`gatling_spin_glow.vmt`_ and find this string *`"$color2"    "[1 1 1]"`*
