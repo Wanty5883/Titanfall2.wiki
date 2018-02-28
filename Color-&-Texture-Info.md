@@ -16,7 +16,7 @@ You can get more brightness using value up than 1. For heat color I would recomm
 
 ## VTF
 Here more information around VTF files. I'll refer to some header down bellow from guides.
-### How to edit animated texture
+### How to edit animated texture color
 Once you loaded the texture in VTFEdit, extract it as PNG outside your extracted folder 
 > e.g. C:\Users\YourSessionName\Documents\Titanfall 2 Modding\extracted texture
 
