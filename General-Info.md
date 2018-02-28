@@ -1,5 +1,5 @@
 # General info
-Before getting into modding Titanfall 2. You must backup any VPK files that you will get into, if you mess up or obscure reason your VPK files get corrupted, you don't need to download them via Origin because you have a backup !
+Before getting into modding Titanfall 2. You must backup any VPK files that you will get into ([more info](https://github.com/Wanty5883/Titanfall2/wiki/General-Info/_edit#how-to-extract-vpks-properly-)), if you mess up or for obscure reason your VPK files get corrupted, you don't need to download them via Origin because you have a backup !
 In thoose guide, at the begenning of each one of them I'll put the directory to the right VPK file to use.
 ## Tools
 Here a list of the tool I use in the different things I do around Titanfall 2. I'll refer to them in the different guide, I'll put link / info about them here.
@@ -7,5 +7,14 @@ Here a list of the tool I use in the different things I do around Titanfall 2. I
 * VTFEdit - 
 * Source VMT Color - [Download](https://dev.cra0kalo.com/?p=155)
 * VTFVer - [Download](http://cra0kalo.com/public/VTFVer.zip)
-## Notes
+## How to extract VPK's properly ?
+When you are about to extract VPK files, you need a directory where files will be extracted from the selected VPK. This folder **should not** be inside your game directory. I would recommend you create a folder with an easy name like *`Titanfall 2 Modding`* in:
+> C:\Users\YourSessionName\Documents
+
+Once you created this folder I would also recommend you to create a subfolder *`backup`* dedicated for, guess what... backup (Yey !)
+
+Open the VPK Tool and press CTRL+O. Navigate to your game folder and open the right file (based on the guide you are reading). Once you loaded the VPK in the tool, click on the menu icon called *`Extract All`*. I personally put thoose files in a folder with the same name as the extracted VPK, way easier to manage when you extract files from different VPK's.
+
+After the extraction is complete, open the folder where you extracted your files and delete the “extracted_logs” folder.
+
 Only open VPK files from the game directory. If you try to open VPK files from your backup folder, this will not work !
