@@ -9,6 +9,9 @@ This page refer a list of the different values and how to use them about the wea
 This page refer a list of the different values and information around color editing and texture editing. bellow that category there is guides for how to. The different guides will refer to that page when need precise information or process
 ### TODO list
 * Bullet & muzzle flash values
+* Custom CFG file
+* Advanced launch options - Command line arguments
+* Commands
 * ~Sword block color~
 * Ion splitter rifle
 * Thermite color
