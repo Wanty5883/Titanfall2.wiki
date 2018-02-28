@@ -18,7 +18,7 @@ Some crosshair are dynamics, like the charge rifle, frag grenade and couples of 
 
 picture | value                  | picture | value                  |
 ------- | ---------------------- | ------- | ---------------------- |
- ![](https://github.com/Wanty5883/Titanfall2/blob/master/picture/Crosshair/Pilot/ALTERNATOR.png?raw=true)| ui/crosshair_plus      | t        | ui/crosshair_wingman_n |
+ <img src="https://github.com/Wanty5883/Titanfall2/blob/master/picture/Crosshair/Pilot/ALTERNATOR.png" width="128" height="128"> | ui/crosshair_plus      | <img src="https://github.com/Wanty5883/Titanfall2/blob/master/picture/Crosshair/Pilot/ALTERNATOR.png" width="128" height="128"> | ui/crosshair_wingman_n |
 
 ## base_spread
 This value set the based size of the crosshair, this won't change the vector size but the distance between the center of the screen and the different parts of the crosshair. You can use positive or negative values.
