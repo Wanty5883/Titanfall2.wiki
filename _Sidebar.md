@@ -6,3 +6,5 @@
     * [Crosshair](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair)
   * [Color & Particles info](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Particles-Info)
     * [Weapon heat color](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color)
+
+* [**Special Thanks**](https://github.com/Wanty5883/Titanfall2/wiki/Special-thanks)
