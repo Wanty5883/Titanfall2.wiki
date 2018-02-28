@@ -1,5 +1,6 @@
 * [**Home**](https://github.com/Wanty5883/Titanfall2/wiki)
 
 * [**Modding**](https://github.com/Wanty5883/Titanfall2/wiki/Modding)
-  * [Crosshair](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair)
-  * [Color](https://github.com/Wanty5883/Titanfall2/wiki/Color)
+  * [General Info](https://github.com/Wanty5883/Titanfall2/wiki/General-Info)
+    * [Crosshair](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair)
+    * [Color](https://github.com/Wanty5883/Titanfall2/wiki/Color)
