@@ -20,6 +20,8 @@ For editing the Sword Block FX color, go to this directory:
 Open the file _`titan_sword_block_fx.vmt`_ and find this string *`"$color2"  "[1 0 1]"`*
 
 [Here](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Particles-Info#layercolor) more information about that value and how to edit the way you like.
+## Example
+[Here](https://gfycat.com/LivelyEqualDevilfish) is a little example.
 # Repacking
 [How to repack VPK files proprely ?](https://github.com/Wanty5883/Titanfall2/wiki/General-Info#how-to-repack-vpk-files-proprely-)
 
