@@ -176,7 +176,7 @@ Scorch | mp_titanweapon_flame_wall.txt
 Tone | mp_titanweapon_salvo_rockets.txt
 
 ## My sample
-Here is a list of what I'm using personally. You can have a preview in the screenshots above [here](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/_edit#crosshair-example). Scroll to right side, there is a 3rd crosshair for some weapons.
+Here is a list of what I'm using personally. You can have a preview in the screenshots above [here](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/_edit#crosshair-example). This table is wider than the page itself, must scroll to the right side.
 
 Weapon         | Crosshair1              | Speard | Crosshair2             | Speard | Crosshair3              | Spread |
 -------------- | ----------------------- | -----: | ---------------------- | -----: | ----------------------- | -----: |
