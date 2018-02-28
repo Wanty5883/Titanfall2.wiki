@@ -11,7 +11,7 @@ Here is a list of the tools to use for modding Titanfall 2.
 * VTFEdit -  
 * Source VMT Color - [Download](https://dev.cra0kalo.com/?p=155)
 * VTFVer - [Download](http://cra0kalo.com/public/VTFVer.zip)
-* VPK renamer / move - [Info here](https://github.com/Wanty5883/Titanfall2/wiki/General-Info/vpk-renamer--move
+* VPK renamer / move - [Info here](https://github.com/Wanty5883/Titanfall2/wiki/General-Info/vpk-renamer--move)
 
 ## How to extract VPK's properly ?
 When you are about to extract VPK files, you need a directory where files will be extracted from the selected VPK. This folder **should not** be inside your game directory. I would recommend you create a folder with an easy name like *`Titanfall 2 Modding`* in:
