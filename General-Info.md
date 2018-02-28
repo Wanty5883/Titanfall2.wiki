@@ -4,17 +4,29 @@ In thoose guide, at the begenning of each one of them I'll put the directory to 
 ## Tools
 Here a list of the tool I use in the different things I do around Titanfall 2. I'll refer to them in the different guide, I'll put link / info about them here.
 * Titanfall VPK Tool - [Download](https://dev.cra0kalo.com/?p=137)
-* VTFEdit - 
+* VTFEdit -  
 * Source VMT Color - [Download](https://dev.cra0kalo.com/?p=155)
 * VTFVer - [Download](http://cra0kalo.com/public/VTFVer.zip)
 ## How to extract VPK's properly ?
 When you are about to extract VPK files, you need a directory where files will be extracted from the selected VPK. This folder **should not** be inside your game directory. I would recommend you create a folder with an easy name like *`Titanfall 2 Modding`* in:
 > C:\Users\YourSessionName\Documents
 
+> C:\Users\YourSessionName\Documents\Titanfall 2 Modding
+
 Once you created this folder I would also recommend you to create a subfolder *`backup`* dedicated for, guess what... backup (Yey !)
+
+> C:\Users\YourSessionName\Documents\Titanfall 2 Modding\backup
 
 Open the VPK Tool and press CTRL+O. Navigate to your game folder and open the right file (based on the guide you are reading). Once you loaded the VPK in the tool, click on the menu icon called *`Extract All`*. I personally put thoose files in a folder with the same name as the extracted VPK, way easier to manage when you extract files from different VPK's.
 
 After the extraction is complete, open the folder where you extracted your files and delete the *`extracted_logs`* folder.
-> Only open VPK files from the game directory. If you try to open VPK files from your backup folder, this will not work !
+
+**Only open VPK files from the game directory. If you try to open VPK files from your backup folder, this will not work !**
+
+## How to repack VPK files proprely ?
+Open the Titanfall VPK Tool and you have to open the repacker tool, you have 2 way to do that, click on the *`Repack VPK`* icon, or go in *`Tools > Repacker`*. Once the tool opened, give as first directory your extracted folder
+> e.g. C:\Users\YourSessionName\Documents\Titanfall 2 Modding\Extracted\englishclient_mp_common.bsp.pak000_dir.vpk
+
+Then the second directory to give is your ouput, mean where repack file will go. I would recommend that to be simple
+> C:\Users\YourSessionName\Documents\Titanfall 2 Modding\Repack\
 ## Notes
