@@ -10,4 +10,5 @@
     * [Sword block color](https://github.com/Wanty5883/Titanfall2/wiki/Sword-Block-Color)
     * [Power shot heat color](https://github.com/Wanty5883/Titanfall2/wiki/Predator-Canon-Power-Shot-heat-color)
 
+* [**Contact**](https://github.com/Wanty5883/Titanfall2/wiki/Contact)
 * [**Special Thanks**](https://github.com/Wanty5883/Titanfall2/wiki/Special-thanks)
