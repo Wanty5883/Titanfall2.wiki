@@ -17,7 +17,7 @@ Now that these files have been backed up and everything installed. Navigate to y
 # Editing
 For editing the Sword Block FX color, go to this directory:
 > materials\models\fx
-Open the file _`titan_sword_block_fx.vmt`_ and find this string *`"$color2"  "[1 0 1]"`*
+Open the file _`titan_sword_block_fx.vmt`_ and find this string *`"$color2"    "[1 1.5 2]"`*
 
 [Here](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Particles-Info#layercolor) more information about that value and how to edit the way you like.
 ## Example
