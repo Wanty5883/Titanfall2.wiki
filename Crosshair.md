@@ -65,7 +65,7 @@ You can change the *`base_spread`* value to change the based size of the crossha
 ![](http://www.noskill.eu/wp-content/uploads/2017/09/Titanfall-2-09.02.2017-21.25.50.05-1024x576.png)
 ![](http://www.noskill.eu/wp-content/uploads/2017/09/Titanfall-2-09.02.2017-21.27.53.06-1024x576.png)
 ## Crosshair value
-![](https://cdn.discordapp.com/attachments/414042852352458761/418224605870948365/Crosshair_list.PNG)
+[Here](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-info#uicrosshair)
 ## Config file name
 [Here](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-info#file-location)
 ## My sample
