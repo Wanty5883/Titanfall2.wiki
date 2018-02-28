@@ -8,6 +8,6 @@
     * [Weapon heat color](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color)
     * [Voxtex shield color](https://github.com/Wanty5883/Titanfall2/wiki/Vortex-Shield-Color)
     * [Sword block color](https://github.com/Wanty5883/Titanfall2/wiki/Sword-Block-Color)
-    * [Predator canon power shot heat color](https://github.com/Wanty5883/Titanfall2/wiki/Predator-Canon-Power-Shot-heat-color)
+    * [Power shot heat color](https://github.com/Wanty5883/Titanfall2/wiki/Predator-Canon-Power-Shot-heat-color)
 
 * [**Special Thanks**](https://github.com/Wanty5883/Titanfall2/wiki/Special-thanks)
