@@ -8,7 +8,7 @@ This Discord server **is not a support server to vpk modding** (same for private
 Here is a list of the tools to use for modding Titanfall 2.
 
 * Titanfall VPK Tool - [Download](https://dev.cra0kalo.com/?p=137)
-* VTFEdit -  
+* VTFEdit - [Download](http://nemesis.thewavelength.net/index.php?c=238&o=30)
 * Source VMT Color - [Download](https://dev.cra0kalo.com/?p=155)
 * VTFVer - [Download](http://cra0kalo.com/public/VTFVer.zip)
 * VPK renamer / move - [Info here](https://github.com/Wanty5883/Titanfall2/wiki/General-Info#vpk-renamer--move)
