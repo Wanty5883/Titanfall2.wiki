@@ -20,7 +20,7 @@ For editing the Power Shot heat color, go to this directory:
 
 Open the file _`gatling_spin_glow.vmt`_ and find this string *`"$color2"    "[1 1 1]"`*
 
-[Here](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Particles-Info#layercolor) more information about that value and how to edit the way you like.
+[Here](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info#layercolor) more information about that value and how to edit the way you like.
 ## Example
 [Here](https://gfycat.com/ShallowEasyAmericanrobin) is a little example.
 # Repacking
