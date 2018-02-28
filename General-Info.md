@@ -1,5 +1,9 @@
 # General info
 Before getting into modding Titanfall 2, you should backup any VPK files that you will get into ([more info](https://github.com/Wanty5883/Titanfall2/wiki/General-Info/_edit#how-to-extract-vpks-properly-)), if you mess up or  your VPK files get corrupted, you don't need to download them via Origin because you have a backup ! In this guide, the location of each VPK file will be listed at the beginning of a section.
+
+This GitHub will be updated soon as I get new information about what’s possible around modding. You can check our [NoSkill Discord server](https://discord.gg/sEgmTKg) where I leave update notification each time I add content.
+
+This Discord server **is not a support server to vpk modding** (same for private message huh ?). If you follow the guide correctly that would work.
 ## Tools
 Here is a list of the tools to use for modding Titanfall 2.
 
@@ -7,7 +11,7 @@ Here is a list of the tools to use for modding Titanfall 2.
 * VTFEdit -  
 * Source VMT Color - [Download](https://dev.cra0kalo.com/?p=155)
 * VTFVer - [Download](http://cra0kalo.com/public/VTFVer.zip)
-* VPK renamer / move - [Info here](
+* VPK renamer / move - [Info here](https://github.com/Wanty5883/Titanfall2/wiki/General-Info/vpk-renamer--move
 
 ## How to extract VPK's properly ?
 When you are about to extract VPK files, you need a directory where files will be extracted from the selected VPK. This folder **should not** be inside your game directory. I would recommend you create a folder with an easy name like *`Titanfall 2 Modding`* in:
