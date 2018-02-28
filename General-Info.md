@@ -37,4 +37,5 @@ Before moving thoose 2 files into your game directory, they have to be renamed. 
 Rename pak000_000.vpk *to* **client_mp_common.bsp.pak000_000.vpk**
 
 Rename pak000_dir.vpk *to* **englishclient_mp_common.bsp.pak000_dir.vpk**
+
 ## Notes
