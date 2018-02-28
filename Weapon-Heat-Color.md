@@ -17,7 +17,7 @@ Now that these files have been backed up and everything installed. Navigate to y
 # Editing
 To edit the following weapon heat colors you need to find their .vmt files. Using VTFEdit or your text editor find the line _`$layercolor2`_. Further in this guide you will find the different file locations and details about what modifications can be done.
 
-[Here](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Particles-Info#layercolor) more information about that value and how to edit the way you like.
+[Here](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info#layercolor) more information about that value and how to edit the way you like.
 ## LSTAR
 For editing lstar heat color, go to this location
 > \materials\models\weapons\lstar
