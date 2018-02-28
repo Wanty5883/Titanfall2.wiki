@@ -1,4 +1,10 @@
 # Table of contents
+* [RUI_CrosshairData](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-info#rui_crosshairdata)
+  * [active_crosshair_count](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-info#active_crosshair_count)
+  * [ui/crosshair](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-info#uicrosshair)
+  * [base_spread](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-info#base_spread)
+* [Effects](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-info#effects)
+  * [impact_effect_table](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-info#impact_effect_table)
 
 # RUI_CrosshairData
 Bracket where go the following values
