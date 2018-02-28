@@ -1,0 +1,1 @@
+* [Home](https://github.com/Wanty5883/Titanfall2/wiki)
