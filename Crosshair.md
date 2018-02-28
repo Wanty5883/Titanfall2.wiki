@@ -1,5 +1,4 @@
-# Crosshair
-## Table of contents
+# Table of contents
 * [Preparation](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/preparation)
 * [Unpacking](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/unpacking)
 * [Editing](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/editing)
@@ -8,7 +7,7 @@
   * [Config File Name](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/config-file-name)
   * [My Sample](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/my-sample)
 * [Repacking](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/repacking)
-## Preparation
+# Preparation
 Navigate to your folder and find this VPK file:
 > Origin Games\Titanfall2\vpk\
 
@@ -17,12 +16,12 @@ Copy these file and paste them in an empty folder somewhere else:
 * client_mp_common.bsp.pak000_000.vpk
 
 You will need the Titanfall VPK Tool, the program which will allow you to open and repack Titanfall VPK files. [Here](https://github.com/Wanty5883/Titanfall2/wiki/General-Info)
-## Unpacking
+# Unpacking
 Now that these files have been backed up and everything installed. Navigate to your game folder and open this file:
 > Origin Games\Titanfall2\vpk\englishclient_mp_common.bsp.pak000_dir.vpk
 
 [How to extract VPK's properly ?](https://github.com/Wanty5883/Titanfall2/wiki/General-Info#how-to-extract-vpks-properly-)
-## Editing
+# Editing
 Go to this location in your extracted folder
 > \scripts\weapons
 
@@ -59,14 +58,14 @@ Crosshair_1
 Don't copy paste the value from this example, use the one you have in the edited file! Note that is also important to change that value to the amount of crosshair you want to combine `active_crosshair_count                      "2"`.
 
 You can change the *`base_spread`* value to change the based size of the crosshair, this won't change the vector size but the distance between the center of the screen and the different parts of the crosshair. You can use positive or negative values
-### Crosshair example
+## Crosshair example
 ![](http://www.noskill.eu/wp-content/uploads/2017/09/Titanfall-2-09.02.2017-21.24.30.02-1024x576.png)
 ![](http://www.noskill.eu/wp-content/uploads/2017/09/Titanfall-2-09.02.2017-21.25.14.04-1024x576.png)
 ![](http://www.noskill.eu/wp-content/uploads/2017/09/Titanfall-2-09.02.2017-21.25.50.05-1024x576.png)
 ![](http://www.noskill.eu/wp-content/uploads/2017/09/Titanfall-2-09.02.2017-21.27.53.06-1024x576.png)
-### Crosshair value
+## Crosshair value
 ![](https://cdn.discordapp.com/attachments/414042852352458761/418224605870948365/Crosshair_list.PNG)
-### Config file name
+## Config file name
 **__AR - Assault Rifle__**
 
 Weapon name | File name
@@ -175,7 +174,7 @@ Ronin | mp_titanweapon_arc_wave.txt
 Scorch | mp_titanweapon_flame_wall.txt
 Tone | mp_titanweapon_salvo_rockets.txt
 
-### My sample
+## My sample
 Here is a list of what I'm using personally. You can have a preview in the screenshots above [here](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/_edit#crosshair-example). Scroll to right side, there is a 3rd crosshair for some weapons.
 
 Weapon         | Crosshair1              | Speard | Crosshair2             | Speard | Crosshair3              | Spread |
@@ -223,7 +222,7 @@ Ronin          | ui/crosshair_esmoke     | 0.0
 **Titan offensive**
 Northstar      | ui/crosshair_circle2    | 0.0
 
-## Repacking
+# Repacking
 [How to repack VPK files proprely?](https://github.com/Wanty5883/Titanfall2/wiki/General-Info#how-to-repack-vpk-files-proprely-)
 
 After following step by step the previous link
