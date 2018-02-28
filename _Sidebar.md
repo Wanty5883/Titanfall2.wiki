@@ -7,5 +7,6 @@
   * [Color & Particles info](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Particles-Info)
     * [Weapon heat color](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color)
     * [Voxtex shield color](https://github.com/Wanty5883/Titanfall2/wiki/Vortex-Shield-Color)
+    * [Sword block color](https://github.com/Wanty5883/Titanfall2/wiki/Sword-Block-Color)
 
 * [**Special Thanks**](https://github.com/Wanty5883/Titanfall2/wiki/Special-thanks)
