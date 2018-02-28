@@ -5,6 +5,7 @@
   * [base_spread](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-info#base_spread)
 * [Effects](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-info#effects)
   * [impact_effect_table](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-info#impact_effect_table)
+* [File location](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-info#file-location)
 
 # RUI_CrosshairData
 Bracket where go the following values
@@ -20,6 +21,7 @@ This value set the based size of the crosshair, this won't change the vector siz
 # Effects
 ## impact_effect_table
 This value define the impact animation when the bullet hit on players or walls.
+
 # File location
 #### **__AR - Assault Rifle__**
 
