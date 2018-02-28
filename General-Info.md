@@ -1,12 +1,13 @@
 # General info
-Before getting into modding Titanfall 2. You must backup any VPK files that you will get into ([more info](https://github.com/Wanty5883/Titanfall2/wiki/General-Info/_edit#how-to-extract-vpks-properly-)), if you mess up or for obscure reason your VPK files get corrupted, you don't need to download them via Origin because you have a backup !
-In thoose guide, at the begenning of each one of them I'll put the directory to the right VPK file to use.
+Before getting into modding Titanfall 2, you should backup any VPK files that you will get into ([more info](https://github.com/Wanty5883/Titanfall2/wiki/General-Info/_edit#how-to-extract-vpks-properly-)), if you mess up or  your VPK files get corrupted, you don't need to download them via Origin because you have a backup ! In this guide, the location of each VPK file will be listed at the beginning of a section.
 ## Tools
 Here a list of the tool I use in the different things I do around Titanfall 2. I'll refer to them in the different guide, I'll put link / info about them here.
 * Titanfall VPK Tool - [Download](https://dev.cra0kalo.com/?p=137)
 * VTFEdit -  
 * Source VMT Color - [Download](https://dev.cra0kalo.com/?p=155)
 * VTFVer - [Download](http://cra0kalo.com/public/VTFVer.zip)
+* VPK renamer / move - [Info here](
+
 ## How to extract VPK's properly ?
 When you are about to extract VPK files, you need a directory where files will be extracted from the selected VPK. This folder **should not** be inside your game directory. I would recommend you create a folder with an easy name like *`Titanfall 2 Modding`* in:
 > C:\Users\YourSessionName\Documents
@@ -32,10 +33,18 @@ Then the second directory to give is your ouput, mean where repack file will go.
 
 Leave the VPK file name as is, and then click *`Build VPK`*. Once the PVK file have been built, navigate to their location. You will find two files named *`pak000_000.vpk`* *`pack000_dir.vpk`*.
 Before moving thoose 2 files into your game directory, they have to be renamed. In each guide, you have to backup 2 files, their name have to be pasted on the 2 new files. You have to consider *`_dir`* in the name, that would indicate you which file get the right name. (Yeah I know, wreid. Let me show you an example !)
+
 **e.g.**
-
 Rename pak000_000.vpk *to* **client_mp_common.bsp.pak000_000.vpk**
-
 Rename pak000_dir.vpk *to* **englishclient_mp_common.bsp.pak000_dir.vpk**
 
+## VPK renamer / move
+Bored of renaming / moving VPK files back to game directory ? There is a little batch script you can use !
+
+```
+ren "pak000_000.vpk" "client_mp_common.bsp.pak000_000.vpk"
+ren "pak000_dir.vpk" "englishclient_mp_common.bsp.pak000_dir.vpk"
+move "client_mp_common.bsp.pak000_000.vpk" "OriginGame\Titanfall2\vpk\client_mp_common.bsp.pak000_000.vpk"
+move "englishclient_mp_common.bsp.pak000_dir.vpk" "OriginGame\Titanfall2\vpk\englishclient_mp_common.bsp.pak000_dir.vpk"
+```
 ## Notes
