@@ -39,7 +39,8 @@ From this part to the bottom of the *`RUI_CrosshairData`* bracket that's the par
 To change the crosshair, you have to change the *`ui`* with the one you want. You can find the value for the different crosshair in the game down bellow.
 
 For example, change
-> ui/crosshair_tri        to        ui/crosshair_alternator
+
+_`ui/crosshair_tri`_        to        _`ui/crosshair_alternator`_
 
 That will change the classic AR / SMG (used on R201, CAR, R97...) to the Alternator crosshair.
 
