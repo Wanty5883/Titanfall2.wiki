@@ -15,6 +15,6 @@ Once you created this folder I would also recommend you to create a subfolder *`
 
 Open the VPK Tool and press CTRL+O. Navigate to your game folder and open the right file (based on the guide you are reading). Once you loaded the VPK in the tool, click on the menu icon called *`Extract All`*. I personally put thoose files in a folder with the same name as the extracted VPK, way easier to manage when you extract files from different VPK's.
 
-After the extraction is complete, open the folder where you extracted your files and delete the “extracted_logs” folder.
+After the extraction is complete, open the folder where you extracted your files and delete the *`extracted_logs`* folder.
 > Only open VPK files from the game directory. If you try to open VPK files from your backup folder, this will not work !
 ## Notes
