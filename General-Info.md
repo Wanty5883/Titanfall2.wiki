@@ -29,4 +29,12 @@ Open the Titanfall VPK Tool and you have to open the repacker tool, you have 2 w
 
 Then the second directory to give is your ouput, mean where repack file will go. I would recommend that to be simple
 > C:\Users\YourSessionName\Documents\Titanfall 2 Modding\Repack\
+
+Leave the VPK file name as is, and then click *`Build VPK`*. Once the PVK file have been built, navigate to their location. You will find two files named *`pak000_000.vpk`* *`pack000_dir.vpk`*.
+Before moving thoose 2 files into your game directory, they have to be renamed. In each guide, you have to backup 2 files, their name have to be pasted on the 2 new files. You have to consider *`_dir`* in the name, that would indicate you which file get the right name. (Yeah I know, wreid. Let me show you an example !)
+**e.g.**
+
+Rename pak000_000.vpk *to* **client_mp_common.bsp.pak000_000.vpk
+
+Rename pak000_dir.vpk *to* **englishclient_mp_common.bsp.pak000_dir.vpk**
 ## Notes
