@@ -1,12 +1,13 @@
 # Crosshair
 ## Table of contents
-* [Preparation](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/_edit#preparation)
-* [Unpacking](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/_edit#unpacking)
-* [Editing](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/_edit#editing)
-  * [Crosshair Example](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/_edit#crosshair-example)
-  * [Crosshair Value](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/_edit#crosshair-value)
-  * [Config File Name](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/_edit#config-file-name)
-* [Repacking](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/_edit#repacking)
+* [Preparation](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/preparation)
+* [Unpacking](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/unpacking)
+* [Editing](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/editing)
+  * [Crosshair Example](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/crosshair-example)
+  * [Crosshair Value](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/crosshair-value)
+  * [Config File Name](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/config-file-name)
+  * [My Sample](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/my-sample)
+* [Repacking](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/repacking)
 ## Preparation
 Navigate to your folder and find this VPK file:
 > Origin Games\Titanfall2\vpk\
@@ -144,8 +145,6 @@ Weapon name | File name
 Firestar | mp_weapon_thermite_grenade.txt
 Gravitystar | mp_weapon_grenade_gravity.txt
 Satchel | mp_weapon_satchel.txt
-***
-
 
 **__Titan Weapon__**
 
@@ -225,3 +224,12 @@ Ronin          | ui/crosshair_esmoke     | 0.0
 Northstar      | ui/crosshair_circle2    | 0.0
 
 ## Repacking
+[How to repack VPK files proprely?](https://github.com/Wanty5883/Titanfall2/wiki/General-Info#how-to-repack-vpk-files-proprely-)
+
+After following step by step the previous link
+
+Rename pak000_000.vpk *to* **client_mp_common.bsp.pak000_000.vpk**
+Rename pak000_dir.vpk *to* **englishclient_mp_common.bsp.pak000_dir.vpk**
+
+Place both of the renamed files back into your game directory and then launch Titanfall 2. You should be able to see your new crosshair!
+> Origin Games\Titanfall2\vpk\
