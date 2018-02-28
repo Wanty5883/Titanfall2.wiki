@@ -229,6 +229,7 @@ Northstar      | ui/crosshair_circle2    | 0.0
 After following step by step the previous link
 
 Rename pak000_000.vpk *to* **client_mp_common.bsp.pak000_000.vpk**
+
 Rename pak000_dir.vpk *to* **englishclient_mp_common.bsp.pak000_dir.vpk**
 
 Place both of the renamed files back into your game directory and then launch Titanfall 2. You should be able to see your new crosshair!
