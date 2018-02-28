@@ -8,4 +8,6 @@ This is the kind of value you might encounter in Titanfall VMT files.
 ```
 $layercolor2      "[3 0 3]"
 ```
-This color values are not *hex*, *RGB* or *HSL*. Here the value [1 1 1] is pure white, [0 0 0] is pure black. Based on that other color can be set. With math you can obtain precise color, but well good luck with that ! I use the [SourceVMTColor](https://github.com/Wanty5883/Titanfall2/wiki/General-Info#tools) tool which make things lot easier. Very easy to use.
+_`$layercolor2`_ use rgb values but not 0 – 255. When you use brackets, Source interprets the values contained in the brackets as rgb in %. If you are not familiar with rgb values I recommend you take a look at [SourceVMTColor](https://github.com/Wanty5883/Titanfall2/wiki/General-Info#tools), this tool make things lot easier. If you are familiar with rgb values 255 become 1 and 0 still 0. For example this pink [255 0 255] become [1 0 1] in percent. [1 1 1] is pure white and [0 0 0] black.
+
+You can get more brightness using value up than 1. For heat color I would recommend to use value between 1 and 5. More is too much in game (personnal preference).
