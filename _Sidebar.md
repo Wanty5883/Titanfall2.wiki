@@ -4,7 +4,7 @@
   * [General Info](https://github.com/Wanty5883/Titanfall2/wiki/General-Info)
   * [Weapon config info](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-info)
     * [Crosshair](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair)
-  * [Color & Particles info](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Particles-Info)
+  * [Color & Texture info](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info)
     * [Weapon heat color](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color)
     * [Voxtex shield color](https://github.com/Wanty5883/Titanfall2/wiki/Vortex-Shield-Color)
     * [Sword block color](https://github.com/Wanty5883/Titanfall2/wiki/Sword-Block-Color)
