@@ -1,7 +1,8 @@
 # General info
 Before getting into modding Titanfall 2, you should backup any VPK files that you will get into ([more info](https://github.com/Wanty5883/Titanfall2/wiki/General-Info/_edit#how-to-extract-vpks-properly-)), if you mess up or  your VPK files get corrupted, you don't need to download them via Origin because you have a backup ! In this guide, the location of each VPK file will be listed at the beginning of a section.
 ## Tools
-Here a list of the tool I use in the different things I do around Titanfall 2. I'll refer to them in the different guide, I'll put link / info about them here.
+Here is a list of the tools to use for modding Titanfall 2.
+
 * Titanfall VPK Tool - [Download](https://dev.cra0kalo.com/?p=137)
 * VTFEdit -  
 * Source VMT Color - [Download](https://dev.cra0kalo.com/?p=155)
@@ -47,4 +48,6 @@ ren "pak000_dir.vpk" "englishclient_mp_common.bsp.pak000_dir.vpk"
 move "client_mp_common.bsp.pak000_000.vpk" "OriginGame\Titanfall2\vpk\client_mp_common.bsp.pak000_000.vpk"
 move "englishclient_mp_common.bsp.pak000_dir.vpk" "OriginGame\Titanfall2\vpk\englishclient_mp_common.bsp.pak000_dir.vpk"
 ```
+That's the script for *`englishclient_mp_common.bsp.pak000_dir.vpk`*, it can be adapted to any other VPK you edit quite often. **Don't forget to add correctly the game directory by replacing** *`OriginGame`* with e.g.
+> C:\ProgramFile\Origin\Titanfall2\vpk\
 ## Notes
