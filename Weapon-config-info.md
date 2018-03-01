@@ -36,7 +36,7 @@ picture | value                  | picture | value                  |
 This value set the based size of the crosshair, this won't change the vector size but the distance between the center of the screen and the different parts of the crosshair. You can use positive or negative values.
 # Effects
 ## impact_effect_table
-This value define the impact animation when the bullet hit on players or walls.
+This value define the impact animation when the bullet hit on players or walls. It can be added to weapon who don't already have this value. As I tested before, is not possible to combine multiple impact.
 ## tracer_effect
 ## tracer_effect_first_person
 # File location
