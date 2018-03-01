@@ -38,7 +38,7 @@ This value set the based size of the crosshair, this won't change the vector siz
 ## impact_effect_table
 This value define the impact animation when the bullet hit on players or walls.
 ## tracer_effect
-##tracer_effect_first_person
+## tracer_effect_first_person
 # File location
 #### **__AR - Assault Rifle__**
 
