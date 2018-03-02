@@ -1,5 +1,5 @@
 # Preparation
-In this guide you will have to edit VTF files. I will recommend to use the software [VTFEdit](https://github.com/Wanty5883/Titanfall2/wiki/General-Info#tools) to open and extract them. To edit the textures, I personally use Photoshop and Paint.net.
+In this guide you will have to edit VTF files. I would recommend you to use the software [VTFEdit](https://github.com/Wanty5883/Titanfall2/wiki/General-Info#tools) to open and extract them. To edit the textures, I personally use Photoshop and Paint.net.
 
 Navigate to your folder and find this VPK file:
 > Origin Games\Titanfall2\vpk\
