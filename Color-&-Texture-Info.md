@@ -24,11 +24,11 @@ PNG format is important, for animated texture you need transparent background.
 
 There is not only one way to edit animated texture, I'll show my way to do it but if you don't like it I'm pretty sure that you can find another way on our friend Google, like I found myself !
 
-1. __Load the picture into Photoshop__
+##### 1. __Load the picture into Photoshop__
 
 Load the PNG file into Adobe Photoshop, should look like so. That background made up of a white and grey square means that your background is transparent. That's very important ! If you don't [have same result](https://raw.githubusercontent.com/Wanty5883/Titanfall2/master/picture/Animated%20texture1.PNG) then you must doing something wrong (Do not use the picture from the link above, ok?)
 
-2. __Open gradient map__
+##### 2. __Open gradient map__
 
 ![](https://github.com/Wanty5883/Titanfall2/blob/master/picture/Animated%20texture2.PNG?raw=true)
 
@@ -43,11 +43,11 @@ Once you loaded the gradient map, it will add a layer and change the color of th
 
 About my personal preference, I would try to get close as possible of the original saturation. Here is something very similar to what [I use](https://github.com/Wanty5883/Titanfall2/blob/master/picture/Animated%20texture5.PNG?raw=true) IG. You play around with this tool, you will get used to it pretty easy.
 
-3. __Save texture__
+##### 3. __Save texture__
 
 Once you have the color you want, export the texture as PNG (again very important) and make sure that you still have a transparent background. Do not make any other change to the texture such as size, compression, file format... etc
 
-4. __Import texture to VTFEdit__
+##### 4. __Import texture to VTFEdit__
 
 Import the edited texture in VTFEdit with the shortcut *`CTRL+I`* and load the texture. VTFEdit will ask to set some settings.
 * General:
