@@ -1,5 +1,5 @@
 # Preparation
-In this guide you will have to edit vmt files. I will recommend to use the software [VTFEdit](https://github.com/Wanty5883/Titanfall2/wiki/General-Info#tools) to edit them. You can use text editor for that such as Atom, NotePad++, VIM and many other ones would work fine.
+In this guide you will have to edit vmt files. I would recommend you to use the software [VTFEdit](https://github.com/Wanty5883/Titanfall2/wiki/General-Info#tools) to edit them. You can use text editor for that such as Atom, NotePad++, VIM and many other ones would work fine.
 
 Navigate to your folder and find this VPK file:
 > Origin Games\Titanfall2\vpk\
