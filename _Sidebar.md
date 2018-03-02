@@ -12,6 +12,6 @@
     * [Vortex shield](https://github.com/Wanty5883/Titanfall2/wiki/Vortex-Shield-Color)
     * [Weapon heat](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color)
   * Texture
-
+### [**TODO**](https://github.com/Wanty5883/Titanfall2/wiki/TODO)
 ### [**Contact**](https://github.com/Wanty5883/Titanfall2/wiki/Contact)
 ### [**Special Thanks**](https://github.com/Wanty5883/Titanfall2/wiki/Special-thanks)
