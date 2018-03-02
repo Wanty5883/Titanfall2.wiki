@@ -10,4 +10,4 @@ This page refers to a list of the different values and how to use them for the w
 ## [Color & Texture info](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info)
 This page refers to a list of the different values and information around color editing and texture editing. Below that category there are "how to" guides. The different guides will refer to the ["Color & Texture info"](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info) page when need precise information or process is needed.
 # [Special Thanks](https://github.com/Wanty5883/Titanfall2/wiki/Special-thanks)
-A list of great people who helped me around this GitHub reposite.
+A list of great people who helped me around this GitHub repository.
