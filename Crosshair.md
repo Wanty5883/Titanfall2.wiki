@@ -1,12 +1,12 @@
 # Table of contents
-* [Preparation](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/preparation)
-* [Unpacking](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/unpacking)
-* [Editing](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/editing)
-  * [Crosshair Example](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/crosshair-example)
-  * [Crosshair Value](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/crosshair-value)
-  * [Config File Name](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/config-file-name)
-  * [My Sample](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/my-sample)
-* [Repacking](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair/repacking)
+* [Preparation](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair#preparation)
+* [Unpacking](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair#unpacking)
+* [Editing](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair#editing)
+  * [Crosshair Example](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair#crosshair-example)
+  * [Crosshair Value](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair#crosshair-value)
+  * [Config File Name](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair#config-file-name)
+  * [My Sample](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair#my-sample)
+* [Repacking](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair#repacking)
 # Preparation
 Navigate to your folder and find this VPK file:
 > Origin Games\Titanfall2\vpk\
