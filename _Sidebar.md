@@ -2,6 +2,7 @@
 
 ### [**Modding**](https://github.com/Wanty5883/Titanfall2/wiki/Modding)
 * [General Info](https://github.com/Wanty5883/Titanfall2/wiki/General-Info)
+* [ToDo](https://github.com/Wanty5883/Titanfall2/wiki/TODO)
 * [Weapon config info](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-info)
   * [Crosshair](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair)
 * [Color & Texture info](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info)
@@ -12,6 +13,5 @@
     * [Vortex shield](https://github.com/Wanty5883/Titanfall2/wiki/Vortex-Shield-Color)
     * [Weapon heat](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color)
   * Texture
-### [**TODO**](https://github.com/Wanty5883/Titanfall2/wiki/TODO)
 ### [**Contact**](https://github.com/Wanty5883/Titanfall2/wiki/Contact)
 ### [**Special Thanks**](https://github.com/Wanty5883/Titanfall2/wiki/Special-thanks)
