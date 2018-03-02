@@ -27,7 +27,7 @@ const VORTEX_SPHERE_COLOR_PAS_ION_VORTEX            = <115, 174, 255>   // blue
 ```
 The colour code is rgb 0 – 255. The value FULL, MED and EMPTY are the different energy states of Ion. The last one (PAS_ION_VORTEX) is for amped vortex shield tier, if you are using this tier on your Ion, this line will overwrite FULL.
 
-I wouldn’t recommend you pure colour (pure pink is 255 0 255 for example) they are too bright and would be difficult to see through. I personally reduce the value between 170 to 200 instead of 255. You can change the different eneergy states to the same colour, but you won’t know the amount of energy on an enemy Ion vortex shield anymore. I personally use pink, purple then original red.
+I wouldn’t recommend you use pure colour (pure pink is 255 0 255 for example) they are too bright and would be difficult to see through. I personally reduce the value between 170 to 200 instead of 255. You can change the different eneergy states to the same colour, but you won’t know the amount of energy on an enemy Ion vortex shield anymore. I personally use pink, purple then original red.
 # Repacking
 [How to repack VPK files proprely ?](https://github.com/Wanty5883/Titanfall2/wiki/General-Info#how-to-repack-vpk-files-proprely-)
 
