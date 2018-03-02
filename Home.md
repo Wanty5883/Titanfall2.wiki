@@ -4,10 +4,10 @@ Anyone is welcome to make suggestions for adding content / improving this repo, 
 
 Please send me a message through the NS Discord server if you notice anything wrong in this repo. You can reach me via [contact](https://github.com/Wanty5883/Titanfall2/wiki/Contact) details.
 ## [General info](https://github.com/Wanty5883/Titanfall2/wiki/General-Info)
-Before getting into Titanfall 2 modding, you must read that page to get a good starting point. In that page you will find a list of usefull tool, guide "How to do proprely" some process required when it come to VPK files and many other usefull stuff that you **must read** !
+Before getting into Titanfall 2 modding, you must read the ["General info"](https://github.com/Wanty5883/Titanfall2/wiki/General-Info) page to get a good starting point. On that page you will find a list of useful tools, a guide on "How to proprely do" some processes required when it come to VPK files and many other useful things that you **must read** !
 ## [Weapon config info](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-info)
-This page refer a list of the different values and how to use them about the weapon "config files", bellow that category there is guides for how to. The different guide will refer to that page when need precise information or process.
+This page refers to a list of the different values and how to use them for the weapon "config files", below that category there are "how to" guides. The different guides will refer to the *weapon config* page when need precise information or process is needed.
 ## [Color & Texture info](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info)
-This page refer a list of the different values and information around color editing and texture editing. bellow that category there is guides for how to. The different guides will refer to that page when need precise information or process
+This page refers to a list of the different values and information around color editing and texture editing. Below that category there are "how to" guides. The different guides will refer to the ["Color & Texture info"](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info) page when need precise information or process is needed.
 # [Special Thanks](https://github.com/Wanty5883/Titanfall2/wiki/Special-thanks)
-A list of great people who helped me around that GitHub.
+A list of great people who helped me around this GitHub reposite.
