@@ -25,7 +25,7 @@ For editing lstar heat color, go to this location
 Open the file *`lstar_heat_charge.vmt`* and find the line _`$layercolor2`_.
 
 You can change this value to any color.
-### Charge Rifle example
+### LSTAR example
 I made a little video that show off different heat color [here](https://www.youtube.com/watch?v=XskIpdwQg9s)
 ## Charge Rifle
 For editing charge rifle, go to this location
