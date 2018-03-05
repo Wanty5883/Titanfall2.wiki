@@ -1,3 +1,9 @@
+# Table of contents
+* [Preparation](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#preparation)
+* [Unpacking](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#unpacking)
+* [Editing](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#editing)
+  * [Creator name color](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#creator-name-color)
+* [Repacking](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#repacking)
 # Preparation
 In this guide you will have to edit res files. You can use text editor for that such as Atom, NotePad++, VIM and many other ones would work fine.
 
