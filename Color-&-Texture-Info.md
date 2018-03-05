@@ -1,4 +1,9 @@
 # Table of contents
+* [VMT & VTF](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info#vmt--vtf)
+  * [VMT](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info#vmt)
+    * [$layercolor](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info#layercolor)
+  * [VTF](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info#vtf)
+    * [How to edit animated texture color](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info#how-to-edit-animated-texture-color)
 # VMT & VTF
 VMT and VTF files work together. VTF files contain textures (graphics) sets and VMT files contain the materials (values).
 ## VMT
