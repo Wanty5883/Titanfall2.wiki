@@ -16,6 +16,7 @@
   * [Visibility](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#visibility)
   * [Languages](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#languages)
   * [Regions](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#regions)
+  * [Message of the day](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#message-of-the-day)
 * [Hidden label](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#hidden-label)
 * [Repacking](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#repacking)
 
