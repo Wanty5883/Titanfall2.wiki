@@ -2,7 +2,6 @@
 * [Preparation](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#preparation)
 * [Unpacking](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#unpacking)
 * [Editing](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#editing)
-  * [Title](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#title)
   * [Creator](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#creator-name)
   * [Net Worth](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#net-worth)
   * [Members](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#members)
@@ -17,6 +16,7 @@
   * [Languages](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#languages)
   * [Regions](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#regions)
   * [Message of the day](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#message-of-the-day)
+  * [Title](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#title)
 * [Hidden label](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#hidden-label)
 * [Repacking](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#repacking)
 
@@ -50,49 +50,6 @@ Open the file *`community_info.res`*
 To make edit easier, down bellow list of code block to the right value you want to edit. To edit color, edit the string *`fgcolor_override  "x x x x"`*. The 3 first value are RGB and the 4th one is the opacity. **In some code block**, mostly what we will call "value" (value, is the result in menus) you won't find this string *`fgcolor_override  "x x x x"`*. Just add it inside the bracket with the RGB + opacity code you want.
 
 Is possible to hide some labels by editing this string *`visible  1`* to 0. The labels where you edit it will be hidden **but** other labels won't fit empty place. You will need to edit both thoose values *`wide`* & *`tall`* for that.
-
-## Title
-Find the following code block
-
-#### Title label
-```
-	InfoTitle
-	{
-		ControlName				Label
-		pin_to_sibling			InfoTitleBackground
-		pin_corner_to_sibling	TOP_LEFT
-		pin_to_sibling_corner	TOP_LEFT
-		xpos					0
-		ypos					0
-		textAlignment			"west"
-		textinsetx				11
-		wide					1100
-		tall					30
-		visible					0
-		textinsety				-1
-		allcaps 				1
-		labelText 				"#COMMUNITY_DETAILS"
-		font 					Default_28
-	}
-```
-#### Title value
-```
-	CommunityName
-	{
-		ControlName				Label
-		pin_to_sibling			InfoBackground
-		pin_corner_to_sibling	TOP_LEFT
-		pin_to_sibling_corner	TOP_LEFT
-		xpos					-32
-		textAlignment			"west"
-		wide					1100
-		tall					40
-		visible					0
-		font 					Default_38
-	}
-```
-You can edit this string *`fgcolor_override  "x x x x"`*. The 3 first value are RGB and the 4th one is the opacity.
-
 
 ## Creator name
 Find the following code block
@@ -690,6 +647,49 @@ Find the following code block
 		fgcolor_override		"255 0 255 255"
 	}
 ```
+You can edit this string *`fgcolor_override  "x x x x"`*. The 3 first value are RGB and the 4th one is the opacity.
+
+## Title
+Find the following code block
+
+#### Title label
+```
+	InfoTitle
+	{
+		ControlName				Label
+		pin_to_sibling			InfoTitleBackground
+		pin_corner_to_sibling	TOP_LEFT
+		pin_to_sibling_corner	TOP_LEFT
+		xpos					0
+		ypos					0
+		textAlignment			"west"
+		textinsetx				11
+		wide					1100
+		tall					30
+		visible					0
+		textinsety				-1
+		allcaps 				1
+		labelText 				"#COMMUNITY_DETAILS"
+		font 					Default_28
+	}
+```
+#### Title value
+```
+	CommunityName
+	{
+		ControlName				Label
+		pin_to_sibling			InfoBackground
+		pin_corner_to_sibling	TOP_LEFT
+		pin_to_sibling_corner	TOP_LEFT
+		xpos					-32
+		textAlignment			"west"
+		wide					1100
+		tall					40
+		visible					0
+		font 					Default_38
+	}
+```
+For now, this isn't the right ones. They are only supposition, any information about this label would be welcome !
 You can edit this string *`fgcolor_override  "x x x x"`*. The 3 first value are RGB and the 4th one is the opacity.
 
 
