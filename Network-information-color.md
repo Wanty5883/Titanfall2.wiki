@@ -2,15 +2,21 @@
 * [Preparation](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#preparation)
 * [Unpacking](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#unpacking)
 * [Editing](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#editing)
+  * [Title](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#title)
   * [Creator](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#creator-name)
-  * [Net Worth]()
-  * [Members]()
-  * [Membership]()
-  * [Happy Hour]()
-  * [Wins]()
-  * [Kills]()
-  * []()
-  * []()
+  * [Net Worth](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#net-worth)
+  * [Members](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#members)
+  * [Membership](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#membership)
+  * [Happy Hour](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#happy-hour)
+  * [Wins](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#wins)
+  * [Kills](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#kills)
+  * [Attitude](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#attitude)
+  * [Category](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#category)
+  * [Mic Policy](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#mics-policy)
+  * [Visibility](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#visibility)
+  * [Languages](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#languages)
+  * [Regions](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#regions)
+* [Hidden label](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#hidden-label)
 * [Repacking](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color#repacking)
 
 
@@ -683,6 +689,12 @@ Find the following code block
 	}
 ```
 You can edit this string *`fgcolor_override  "x x x x"`*. The 3 first value are RGB and the 4th one is the opacity.
+
+
+# Hidden label
+At the end of this file, we can see 2 hidden labels which contain death (opposite of kills) and losses (opposite of wins).
+
+For now, I didn't find a way to get thoose labels show in menus. Any information would be welcome !
 
 
 # Repacking
