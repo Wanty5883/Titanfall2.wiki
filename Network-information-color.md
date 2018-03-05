@@ -695,7 +695,7 @@ You can edit this string *`fgcolor_override  "x x x x"`*. The 3 first value are 
 # Hidden label
 At the end of this file, we can see 2 hidden labels which contain death (opposite of kills) and losses (opposite of wins).
 
-For now, I didn't find a way to get thoose labels show in menus. Any information would be welcome !
+For now, set the value *`visible  1`*show it, but both thoose stats show 0, I guess there is no server track on this stats. They are also by default at the same place then label "Wins" & "Kills", need the right *`wide`* & *`tall`* value in labels. Any information would be welcome !
 
 
 # Repacking
