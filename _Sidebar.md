@@ -15,6 +15,6 @@
     * [Marvin face](https://github.com/Wanty5883/Titanfall2/wiki/Marvin-face)
 * Menus
   * Networks
-    *[Network information color](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color)
+    * [Network information color](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color)
 ### [**Contact**](https://github.com/Wanty5883/Titanfall2/wiki/Contact)
 ### [**Special Thanks**](https://github.com/Wanty5883/Titanfall2/wiki/Special-thanks)
