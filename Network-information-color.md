@@ -51,6 +51,9 @@ To make edit easier, down bellow list of code block to the right value you want 
 
 Is possible to hide some labels by editing this string *`visible  1`* to 0. The labels where you edit it will be hidden **but** other labels won't fit empty place. You will need to edit both thoose values *`wide`* & *`tall`* for that.
 
+![](https://github.com/Wanty5883/Titanfall2/blob/master/picture/community_info.PNG)
+
+
 ## Creator name
 Find the following code block
 #### Creator label
