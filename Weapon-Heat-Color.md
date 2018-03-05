@@ -1,3 +1,11 @@
+# Table of contents
+* [Preparation](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color#preparation)
+* [Unpacking](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color#unpacking)
+* [Editing](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color#editing)
+  * [LSTAR](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color#lstar)
+  * [Charge Rifle](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color#charge-rifle)
+  * [Northstar Railgun](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color#northstar-railgun)
+* [Repacking](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color#repacking)
 # Preparation
 In this guide you will have to edit vmt files. I would recommend you to use the software [VTFEdit](https://github.com/Wanty5883/Titanfall2/wiki/General-Info#tools) to edit them. You can use text editor for that such as Atom, NotePad++, VIM and many other ones would work fine.
 
