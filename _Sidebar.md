@@ -13,6 +13,7 @@
     * [Weapon heat](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color)
   * Texture
     * [Marvin face](https://github.com/Wanty5883/Titanfall2/wiki/Marvin-face)
+* HUD
 * Menus
   * Networks
     * [Information color](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color)
