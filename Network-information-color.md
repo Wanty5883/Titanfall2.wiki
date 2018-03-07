@@ -47,7 +47,7 @@ To edit the Network menu interface text color, go to this location
 
 Open the file *`community_info.res`*
 
-To make edit easier, down bellow list of code block to the right value you want to edit. To edit color, edit the string *`fgcolor_override  "x x x x"`*. The 3 first value are RGB and the 4th one is the opacity. **In some code block**, mostly what we will call "value" (value, is the result in menus) you won't find this string *`fgcolor_override  "x x x x"`*. Just add it inside the bracket with the RGB + opacity code you want.
+To make edit easier, down bellow a list of code block to the right value you want to edit. To edit color, edit the string *`fgcolor_override  "x x x x"`*. The 3 first value are RGB and the 4th one is the opacity. **In some code block**, mostly what we will call "value" (value, is the result in menus) you won't find this string *`fgcolor_override  "x x x x"`*. Just add it inside the bracket with the RGB + opacity code you want.
 
 Is possible to hide some labels by editing this string *`visible  1`* to 0. The labels where you edit it will be hidden **but** other labels won't fit empty place. You will need to edit both thoose values *`wide`* & *`tall`* for that.
 
