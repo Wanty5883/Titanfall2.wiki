@@ -6,7 +6,7 @@ This Discord server **is not a support server** to VPK modding (same for private
 
 How to **not** ask help
 ```
-Wanty: Hey
-Wanty: I don't find R97 config file
+JustaNub: Hey
+JustaNub: I don't find R97 config file
 ```
 Just no.. Just follow the damn guide carefully
