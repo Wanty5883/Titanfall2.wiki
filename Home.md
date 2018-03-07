@@ -1,8 +1,10 @@
 Welcome to the Titanfall2 wiki!
 # Modding
+![](http://www.noskill.eu/wp-content/uploads/2017/02/TF2-Modding.jpg)
 Anyone is welcome to make suggestions for adding content / improving this repo, suggestions are always welcome.
 
 Please send me a message through the NS Discord server if you notice anything wrong in this repo. You can reach me via [contact](https://github.com/Wanty5883/Titanfall2/wiki/Contact) details.
+
 ## [General info](https://github.com/Wanty5883/Titanfall2/wiki/General-Info)
 Before getting into Titanfall 2 modding, you must read the ["General info"](https://github.com/Wanty5883/Titanfall2/wiki/General-Info) page to get a good starting point. On that page you will find a list of useful tools, a guide on "How to proprely do" some processes required when it come to VPK files and many other useful things that you **must read** !
 ## [Weapon config info](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-info)
