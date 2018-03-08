@@ -4,14 +4,20 @@ Before getting into modding Titanfall 2, you should backup any VPK files that yo
 This GitHub will be updated soon as I get new information about what’s possible around modding. You can check the [NoSkill Discord server](https://discord.gg/sEgmTKg) where I leave update notifications each time I add content.
 
 The Discord server **is not a support server for vpk modding** (same for private message huh?). If you follow the guide correctly, everything should work.
+
+
 ## Tools
 Here is a list of the tools to use for modding Titanfall 2.
 
+Titanfall files:
 * Titanfall VPK Tool - [Download](https://dev.cra0kalo.com/?p=137)
+* VPK renamer / move - [Info here](https://github.com/Wanty5883/Titanfall2/wiki/General-Info#vpk-renamer--move)
+
+VTF / VMT files:
 * VTFEdit - [Download](http://nemesis.thewavelength.net/index.php?p=41)
 * Source VMT Color - [Download](https://dev.cra0kalo.com/?p=155)
 * VTFVer - [Download](http://cra0kalo.com/public/VTFVer.zip)
-* VPK renamer / move - [Info here](https://github.com/Wanty5883/Titanfall2/wiki/General-Info#vpk-renamer--move)
+
 
 ## How to extract VPK's properly ?
 When you are about to extract VPK files, you need a directory where files will be extracted from the selected VPK. This folder **should not** be inside your game directory. I would recommend you create a folder with an easy name like *`Titanfall 2 Modding`* in:
@@ -29,6 +35,7 @@ After the extraction is complete, open the folder where you extracted your files
 
 **Only open VPK files from the game directory. If you try to open VPK files from your backup folder, this will not work !**
 
+
 ## How to repack VPK files proprely ?
 Open the Titanfall VPK Tool and you have to open the repacker tool, you have 2 way to do that, click on the *`Repack VPK`* icon, or go in *`Tools > Repacker`*. Once the tool opened, give as first directory your extracted folder
 > e.g. C:\Users\YourSessionName\Documents\Titanfall_2_Modding\Extracted\englishclient_mp_common.bsp.pak000_dir.vpk
@@ -44,6 +51,7 @@ Before moving thoose 2 files into your game directory, they have to be renamed. 
 Rename pak000_000.vpk *to* **client_mp_common.bsp.pak000_000.vpk**
 
 Rename pak000_dir.vpk *to* **englishclient_mp_common.bsp.pak000_dir.vpk**
+
 
 ## VPK renamer / move
 Bored of renaming / moving VPK files back to game directory ? There is a little batch script you can use !
