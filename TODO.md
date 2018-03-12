@@ -9,7 +9,6 @@
 * ~Titan explosion color~
 * ~Legion power shot heat color~
 * ~Fire color~
-* Speedometer
 * FOV & view model
 * General FX color
 * ~Sword block color~
