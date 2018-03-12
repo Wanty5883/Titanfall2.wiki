@@ -9,3 +9,5 @@ I would like to give a special thanks to:
 **Noobie** for testing stuff for me
 
 **Grimmers** and **Bobby** for correcting my English (you may cry if you see my grammar in english.. xD)
+
+**DirectXeon** for making graphics content (check is website template on NS website, amazing !)
