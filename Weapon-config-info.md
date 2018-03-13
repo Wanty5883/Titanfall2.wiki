@@ -118,6 +118,7 @@ Weapon name | File name
 Firestar | mp_weapon_thermite_grenade.txt
 Gravitystar | mp_weapon_grenade_gravity.txt
 Satchel | mp_weapon_satchel.txt
+Arc nade | mp_weapon_grenade_emp.txt
 
 #### **__Titan Weapon__**
 
