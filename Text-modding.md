@@ -1,4 +1,15 @@
 # Table of contents
+* [Preparation](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#preparation)
+* [Unpacking](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#unpacking)
+* [Editing](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#editing)
+  * [Chat](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#chat)
+    * [Prefixes](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#chat-prefixes)
+  * [Titan](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#titan)
+    * [](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#titan-eject-message)
+    * [](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#titan-hud)
+    * [](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#titan-core-meter)
+    * []()
+    * []()
 
 
 
