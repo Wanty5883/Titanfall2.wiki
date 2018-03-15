@@ -5,12 +5,21 @@
   * [Chat](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#chat)
     * [Prefixes](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#chat-prefixes)
   * [Titan](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#titan)
-    * [](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#titan-eject-message)
-    * [](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#titan-hud)
-    * [](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#titan-core-meter)
-    * []()
-    * []()
-
+    * [Eject message](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#titan-eject-message)
+    * [Titan HUD](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#titan-hud)
+    * [Core meter](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#titan-core-meter)
+  * [Kill Feed](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#kill-feed)
+    * [Player connection](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#player-connection)
+    * [Death types](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#death-types)
+  * [LSTAR](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#lstar)
+  * [Gamemode](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#gamemode)
+    * [Capture the flag](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#capture-the-flag)
+    * [Hardpoint](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#amped-hardpoint)
+    * [](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#marked-for-death)
+  * [First strike](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#first-strike)
+  * [Out of map](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#out-of-map)
+  * [Server error](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#server-error)
+* [Repacking](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding#repacking)
 
 
 # Preparation
