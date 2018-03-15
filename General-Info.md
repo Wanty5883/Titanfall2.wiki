@@ -3,7 +3,7 @@ Before getting into modding Titanfall 2, you should backup any VPK files that yo
 
 This GitHub will be updated soon as I get new information about what’s possible around modding. You can check the [NoSkill Discord server](https://discord.gg/sEgmTKg) where I leave update notifications each time I add content.
 
-The Discord server **is not a support server for vpk modding** (same for private message huh?). If you follow the guide correctly, everything should work.
+The Discord server **is not a support server for vpk modding** (same for private message huh?). If you follow the guide correctly, everything should work. *However* talking about modding and asking for help / information are fine. Just read carefully before asking (correction are always welcome!)
 
 
 ## Tools
