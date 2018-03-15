@@ -9,7 +9,7 @@ The Discord server **is not a support server for vpk modding** (same for private
 ## Tools
 Here is a list of the third party software to use for modding Titanfall 2.
 
-Titanfall files:
+Titanfall files
 * Titanfall VPK Tool - [Download](https://dev.cra0kalo.com/?p=137)
 * VPK renamer / move - [Info here](https://github.com/Wanty5883/Titanfall2/wiki/General-Info#vpk-renamer--move)
 * Titanfall 2 weapon renamer - [Download](https://bitbucket.org/lunderdeamon/tf2renamer)
