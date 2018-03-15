@@ -14,12 +14,13 @@ Titanfall files:
 * VPK renamer / move - [Info here](https://github.com/Wanty5883/Titanfall2/wiki/General-Info#vpk-renamer--move)
 * Titanfall 2 weapon renamer - [Download](https://bitbucket.org/lunderdeamon/tf2renamer)
 
-VTF / VMT files:
-
-
-Graphics / animation / texture
+VTF & VMT
 * VTFEdit - [Download](http://nemesis.thewavelength.net/index.php?p=41)
   * VTFVer - [Download](http://cra0kalo.com/public/VTFVer.zip) *not needed anymore, VTFEdit support v7.5*
+* [VTF Shell](https://www.wunderboy.org/valve-hl2source-sdk-tools/#vtf_shell) - Recommended
+
+Graphics / animation / color
+
 * Paint.net - [Download](https://www.getpaint.net/)
   * [Gradient Mapping plug-in](https://forums.getpaint.net/topic/6265-gradient-mapping/)
   * [VTF plug-in](http://nemesis.thewavelength.net/index.php?p=50)
