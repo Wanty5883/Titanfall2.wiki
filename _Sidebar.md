@@ -15,7 +15,7 @@
     * [Marvin face](https://github.com/Wanty5883/Titanfall2/wiki/Marvin-face)
 * Text
   * [General text - r1](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding-r1_language)
-* HUD
+* HUD / UI
 * Menus
   * Networks
     * [Information color](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color)
