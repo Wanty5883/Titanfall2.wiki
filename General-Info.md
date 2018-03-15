@@ -7,7 +7,7 @@ The Discord server **is not a support server for vpk modding** (same for private
 
 
 ## Tools
-Here is a list of the tools to use for modding Titanfall 2.
+Here is a list of the third party software to use for modding Titanfall 2.
 
 Titanfall files:
 * Titanfall VPK Tool - [Download](https://dev.cra0kalo.com/?p=137)
@@ -17,6 +17,12 @@ VTF / VMT files:
 * VTFEdit - [Download](http://nemesis.thewavelength.net/index.php?p=41)
 * Source VMT Color - [Download](https://dev.cra0kalo.com/?p=155)
 * VTFVer - [Download](http://cra0kalo.com/public/VTFVer.zip)
+
+Graphics / animation
+* Paint.net - [Download](https://www.getpaint.net/)
+  * [Gradient Mapping](https://forums.getpaint.net/topic/6265-gradient-mapping/)
+* [RGB Tool converter](http://hewmc.blogspot.fr/2012/12/rgb-to-percentage-converter.html)
+* [GIF splitter](https://ezgif.com/split)
 
 
 ## How to extract VPK's properly ?
