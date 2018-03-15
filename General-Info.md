@@ -1,5 +1,5 @@
 # General info
-Before getting into modding Titanfall 2, you should backup any VPK files that you will get into ([more info](https://github.com/Wanty5883/Titanfall2/wiki/General-Info/how-to-extract-vpks-properly-)), if you mess up or  your VPK files get corrupted, you don't need to download them via Origin because you have a backup! In this guide, the location of each VPK file will be listed at the beginning of a section.
+Before getting into modding Titanfall 2, you should backup any VPK files that you will get into ([more info](https://github.com/Wanty5883/Titanfall2/wiki/General-Info#how-to-extract-vpks-properly-)), if you mess up or  your VPK files get corrupted, you don't need to download them via Origin because you have a backup! In this guide, the location of each VPK file will be listed at the beginning of a section.
 
 This GitHub will be updated soon as I get new information about what’s possible around modding. You can check the [NoSkill Discord server](https://discord.gg/sEgmTKg) where I leave update notifications each time I add content.
 
