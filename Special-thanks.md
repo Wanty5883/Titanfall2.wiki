@@ -10,4 +10,4 @@ I would like to give a special thanks to:
 
 **Grimmers** and **Bobby** for correcting my English (you may cry if you see my grammar in english.. xD)
 
-**DirectXeon** for making graphics content (check is website template on NS website, amazing !)
+**DirectXeon** for making graphics content (check the template he made on NS website, amazing !)
