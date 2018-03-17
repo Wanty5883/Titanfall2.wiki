@@ -21,8 +21,11 @@ To edit ejection explosion color, go to this location
 Open the file *`exp_burst.vtf`* with VTFEdit.
 
 [How to edit animated texture color](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info#how-to-edit-animated-texture-color)
+
 ## Example
 [Here](https://gfycat.com/NecessaryWildDairycow) is an example.
+
+
 # Repacking
 [How to repack VPK files proprely ?](https://github.com/Wanty5883/Titanfall2/wiki/General-Info#how-to-repack-vpk-files-proprely-)
 
