@@ -52,7 +52,7 @@ To edit text, go to this location
 
 To edit most of the text in the game, you need to edit r1 txt file. Depending of your set game language (in Origin) you have to edit the right r1 file. **e.g.** If your game language is english, then you edit the file *`r1_english.txt`*.
 
-Open the file *`r1_english.txt`* and search for code block that are listed down bellow to the right text you want to edit.I won't cover all the content of this file, if you want to change some text that are not listed in this guide, you should note what you seen on your screen and use the function *search* on this file. Any suggestion are welcome ! Check [contact](https://github.com/Wanty5883/Titanfall2/wiki/Contact) for that
+Open the file *`r1_english.txt`* and search for code block that are listed down bellow to the right text you want to edit. I won't cover all the content of this file, if you want to change some text that are not listed in this guide, you should note what you seen on your screen and use the function *search* on this file. Any suggestion are welcome ! Check [contact](https://github.com/Wanty5883/Titanfall2/wiki/Contact) for that
 
 
 ## Chat
