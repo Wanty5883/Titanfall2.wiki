@@ -19,5 +19,6 @@
 * Menus
   * Networks
     * [Information color](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color)
+### **Commands**
 ### [**Contact**](https://github.com/Wanty5883/Titanfall2/wiki/Contact)
 ### [**Special Thanks**](https://github.com/Wanty5883/Titanfall2/wiki/Special-thanks)
