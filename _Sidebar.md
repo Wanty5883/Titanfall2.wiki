@@ -6,12 +6,12 @@
   * [Crosshair](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair)
 * [Color & Texture info](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info)
   * Material value
-    * [Ejection explosion](https://github.com/Wanty5883/Titanfall2/wiki/Titan-Ejection-Explosion-Color)
     * [Power shot heat color](https://github.com/Wanty5883/Titanfall2/wiki/Predator-Canon-Power-Shot-heat-color)
     * [Sword block color](https://github.com/Wanty5883/Titanfall2/wiki/Sword-Block-Color)
     * [Vortex shield color](https://github.com/Wanty5883/Titanfall2/wiki/Vortex-Shield-Color)
     * [Weapon heat color](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color)
   * Texture
+    * [Ejection explosion](https://github.com/Wanty5883/Titanfall2/wiki/Titan-Ejection-Explosion-Color)
     * [Marvin face](https://github.com/Wanty5883/Titanfall2/wiki/Marvin-face)
 * Text
   * [General text - r1](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding-r1_language)
