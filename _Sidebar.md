@@ -13,6 +13,7 @@
   * Texture
     * [Ejection explosion](https://github.com/Wanty5883/Titanfall2/wiki/Titan-Ejection-Explosion-Color)
     * [Grapple & Tether Trap cable](https://github.com/Wanty5883/Titanfall2/wiki/Grapple-&-Tether-Trap-cable-texture)
+    * [Zipline cable](https://github.com/Wanty5883/Titanfall2/wiki/Zipline-cable)
     * [Marvin face](https://github.com/Wanty5883/Titanfall2/wiki/Marvin-face)
 * Text
   * [General text - r1](https://github.com/Wanty5883/Titanfall2/wiki/Text-modding-r1_language)
