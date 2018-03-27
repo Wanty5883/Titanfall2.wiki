@@ -130,8 +130,8 @@ P_doubletake_proj             | Double Take                   |
 weapon_kraber_projectile      | Kraber                        |
 weapon_kraber_projectile_burn | Kraber Amped                  |
 P_proj_predator_alt_pwr       | Red projectile                |
-wpn_grenade_frag_blue					| Blue projectile								|
-wpn_grenade_sonar							| Orange sonar									|
+wpn_grenade_frag_blue	      | Blue projectile		      |
+wpn_grenade_sonar	      | Orange sonar		      |
 wpn_grenade_sonar_titan       | Orange titan sonar            |
 **Electric** | |
 P_wpn_arcball_trail           | Arc launcher                  |
@@ -149,7 +149,7 @@ P_plasma_proj_SM              | Drone in FD                   |
 **Fire** | |
 P_wpn_meteor_trail            | Thermite launcher             |
 P_xo_meteorWave_trail         | Flame core trail              |
-P_grenade_thermite_trail			| Firestar											|
+P_grenade_thermite_trail      | Firestar		      |
 **Smoke** | |
 Rocket_Smoke_Small_Titan      | Rocket launcher               |
 Rocket_Smoke_SMALL_Titan_2    | Electric smoke                |
@@ -165,15 +165,15 @@ wpn_grenade_frag_softball_burn| Softball Amped                |
 **Unknown** | |
 P_wpn_laserTrip_trail         | Laser trip wire               |
 wpn_grenade_sonar_titan_AMP   | Orange titan sonar            |
-wpn_grenade_TT								| Related to gunship						|
-wpn_grenade_TT_mag						| Related to gunship						|
+wpn_grenade_TT	       	      | Related to gunship	      |
+wpn_grenade_TT_mag	      | Related to gunship	      |
 wpn_grenade_TT_activate       | Related to Schorch            |
 P_dragonsbreath_trail         | Leadwall and probably doublet |
 P_arcTrap_light               | Arc trap from FD              |
 test_projectile               | In mp_weapon_arena1(LSTAR)    |
 P_sspectre_proj               | In mp_weapon_arena2           |
 wpn_grenade_frag              | Frag grenade                  |
-P_drone_launch_trail					| Spectre spawner								|
+P_drone_launch_trail	      | Spectre spawner		      |
 
 ## impact_effect_table
 Impact effect are for any weapon in the game, you can add it even if there is any by default
