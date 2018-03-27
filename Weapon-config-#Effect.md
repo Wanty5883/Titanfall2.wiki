@@ -1,5 +1,18 @@
 # Table of contents
-
+* [Preparation](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-%23Effect#preparation)
+* [Unpacking](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-%23Effect#unpacking)
+* [Editing](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-%23Effect#editing)
+  * [Config file name](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-%23Effect#config-file-name)
+  * [tracer_effect](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-%23Effect#tracer_effect)
+    * [Tracer example](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-%23Effect#tracer-example)
+    * [Tracer values](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-%23Effect#tracer-values)
+  * [projectile_trail_effect](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-%23Effect#projectile_trail_effect)
+    * [Projectile example](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-%23Effect#projectile-example)
+    * [Projectile value](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-%23Effect#projectile-value)
+  * [impact_effect_table](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-%23Effect#impact_effect_table)
+    * [Impact example](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-%23Effect#impact-example)
+    * [Impact values](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-%23Effect#impact-value)
+  * [fx_muzzle_flash_view](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-%23Effect#fx_muzzle_flash_view)
 
 # Preparation
 Navigate to your folder and find this VPK file:
@@ -69,8 +82,7 @@ Find that code block to get where is the tracers code part.
 `tracer_effect` will effect the **overall game**, basically it will change the tracer particle of other player using the edited weapon (this is client side of course). `tracer_effect_first_person` will effect **you**. Depending of what you want to do, you can set different value between them. As I tested around, it could be very confusing or even have a bad impact on your game performance too many `tracer_effect` in too many different weapons. I personally rarely change it, I just change `tracer_effect_first_person` most of the time.
 #### Tracer example
 #### Tracer values
-////// TODO //////
-Make a short gif for all of them.. Fuck it
+
 
 Value                         | Notes                         | e.g. |
 ----------------------------- | ----------------------------- | ---- |
@@ -107,6 +119,8 @@ Find that code block to get where is the tracers code part.
 "projectile_trail_effect_0" 					"P_projectile_lstar"
 ```
 You can have different value between normal and amped mode on each weapon config file.
+#### Projectile example
+
 
 #### Projectile value
 Value                         | Notes                         | e.g. |
@@ -182,6 +196,8 @@ Find that code block to get where is the tracers code part.
 "impact_effect_table" 							"titan_bullet"
 ```
 You can have different value between normal and amped mode on each weapon config file.
+#### Impact example
+
 #### Impact value
 In comming
 
