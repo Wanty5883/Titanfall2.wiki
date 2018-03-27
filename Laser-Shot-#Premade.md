@@ -23,7 +23,7 @@ Go to this location in your extracted folder
 Open the file `mp_titanweapon_laser_lite` with your text editor.
 
 ## Example
-![](https://gfycat.com/SickFlashyGermanshepherd)
+[Here](https://gfycat.com/SickFlashyGermanshepherd) show off what do thoose values.
 
 ## Tracer
 Laser shot tracer been changed to thoose values, more info about the tracers [here](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-%23Effect#tracer_effect), you can find on this link what are tracers, how to use them and all the different values you could change for.
