@@ -28,21 +28,21 @@ This folder containt the "config files" for the weapons. Edit thoose files at yo
 This guide will cover value bellow the comment `// Effects` in thoose files. This guide will be large and covert lot of different value, so for an easier navigation refer to the **table of content**. Here is the part of the file we are looking for
 ```
 // Effects
-	"tracer_effect"   							"P_wpn_tracer"
-	"tracer_effect_first_person"                  "P_wpn_tracer"
-	"vortex_absorb_effect"						"wpn_vortex_projectile_rifle_FP"
-	"vortex_absorb_effect_third_person"	   	"wpn_vortex_projectile_rifle"
-	"vortex_absorb_sound"						 "Vortex_Shield_AbsorbBulletSmall"
-	"vortex_absorb_sound_1P_VS_3P"				"Vortex_Shield_AbsorbBulletSmall_1P_VS_3P"
-	"projectile_adjust_to_gun_barrel"			 "1"
+"tracer_effect"   							"P_wpn_tracer"
+"tracer_effect_first_person"                  "P_wpn_tracer"
+"vortex_absorb_effect"						"wpn_vortex_projectile_rifle_FP"
+"vortex_absorb_effect_third_person"	   	"wpn_vortex_projectile_rifle"
+"vortex_absorb_sound"						 "Vortex_Shield_AbsorbBulletSmall"
+"vortex_absorb_sound_1P_VS_3P"				"Vortex_Shield_AbsorbBulletSmall_1P_VS_3P"
+"projectile_adjust_to_gun_barrel"			 "1"
 
-	"fx_shell_eject_view"						 "wpn_shelleject_rifle_assault_FP"
-	"fx_shell_eject_world"						"wpn_shelleject_rifle_assault"
-	"fx_shell_eject_attach"				   	"shell"
+"fx_shell_eject_view"						 "wpn_shelleject_rifle_assault_FP"
+"fx_shell_eject_world"						"wpn_shelleject_rifle_assault"
+"fx_shell_eject_attach"				   	"shell"
 
-	"fx_muzzle_flash_view"						"wpn_muzzleflash_smg_FP"
-	"fx_muzzle_flash_world"		   			"wpn_muzzleflash_smg"
-	"fx_muzzle_flash_attach"	  				"muzzle_flash"
+"fx_muzzle_flash_view"						"wpn_muzzleflash_smg_FP"
+"fx_muzzle_flash_world"		   			"wpn_muzzleflash_smg"
+"fx_muzzle_flash_attach"	  				"muzzle_flash"
 ```
 As you may noticed, for some weapon when you amp them (amped weapon) some effect change. Here what you should look For
 ```
@@ -111,7 +111,7 @@ You can have different value between normal and amped mode on each weapon config
 #### Projectile value
 Value                         | Notes                         | e.g.
 ----------------------------- | ----------------------------- |
-**Classic** | |
+**Classic**                   |                               |
 P_titan_sniper1               | Railgun uncharged             |
 P_titan_sniper2               | Railgun halfcharged           |
 P_titan_sniper3               | Railgun full charged          |
