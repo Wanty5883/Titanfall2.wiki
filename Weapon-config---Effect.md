@@ -109,8 +109,8 @@ Find that code block to get where is the tracers code part.
 You can have different value between normal and amped mode on each weapon config file.
 
 #### Projectile value
-Value                         | Notes                         | e.g.
------------------------------ | ----------------------------- |
+Value                         | Notes                         | e.g. |
+----------------------------- | ----------------------------- | ---- |
 **Classic**                   |                               |
 P_titan_sniper1               | Railgun uncharged             |
 P_titan_sniper2               | Railgun halfcharged           |
