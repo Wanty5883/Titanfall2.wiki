@@ -5,6 +5,8 @@
 * [Weapon config info](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-info)
   * [Crosshair](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair)
   * [Weapon config #Effect](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-%23Effect)
+  * Premade
+     [Laser shot](https://github.com/Wanty5883/Titanfall2/wiki/Laser-Shot-%23Premade)
 * [Color & Texture info](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info)
   * Material value
     * [Power shot heat color](https://github.com/Wanty5883/Titanfall2/wiki/Predator-Canon-Power-Shot-heat-color)
