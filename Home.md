@@ -3,6 +3,8 @@ Welcome to the Titanfall2 wiki!
 ![](http://www.noskill.eu/wp-content/uploads/2017/02/TF2-Modding.jpg)
 Anyone is welcome to make suggestions for adding content / improving this repo, suggestions are always welcome.
 
+Track wiki update on NS Discord server where news are posted soon as any update on the wiki. Check [contact](https://github.com/Wanty5883/Titanfall2/wiki/Contact)
+
 Please send me a message through the NS Discord server if you notice anything wrong in this repo. You can reach me via [contact](https://github.com/Wanty5883/Titanfall2/wiki/Contact) details.
 
 ## [General info](https://github.com/Wanty5883/Titanfall2/wiki/General-Info)
@@ -12,6 +14,8 @@ This page refers to a list of the different values and how to use them for the w
 ## [Color & Texture info](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info)
 This page refers to a list of the different values and information around color editing and texture editing. Below that category there are "how to" guides. The different guides will refer to the ["Color & Texture info"](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info) page when need precise information or process is needed.
 
+
+# Commands
 ![](https://raw.githubusercontent.com/Wanty5883/Titanfall2/master/picture/TF2%20Commands.jpg)
 
 ## [TODO](https://github.com/Wanty5883/Titanfall2/wiki/TODO)
