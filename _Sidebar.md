@@ -8,7 +8,7 @@
   * Premade
     * [Laser shot](https://github.com/Wanty5883/Titanfall2/wiki/Laser-Shot-%23Premade)
 * [Color & Texture info](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info)
-  * Material value
+  * Material
     * [Power shot heat color](https://github.com/Wanty5883/Titanfall2/wiki/Predator-Canon-Power-Shot-heat-color)
     * [Sword block color](https://github.com/Wanty5883/Titanfall2/wiki/Sword-Block-Color)
     * [Vortex shield color](https://github.com/Wanty5883/Titanfall2/wiki/Vortex-Shield-Color)
