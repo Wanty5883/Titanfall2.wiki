@@ -11,6 +11,9 @@ Before getting into Titanfall 2 modding, you must read the ["General info"](http
 This page refers to a list of the different values and how to use them for the weapon "config files", below that category there are "how to" guides. The different guides will refer to the ["Weapon config info"](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-info) page when need precise information or process is needed.
 ## [Color & Texture info](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info)
 This page refers to a list of the different values and information around color editing and texture editing. Below that category there are "how to" guides. The different guides will refer to the ["Color & Texture info"](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info) page when need precise information or process is needed.
+
+![](https://raw.githubusercontent.com/Wanty5883/Titanfall2/master/picture/TF2%20Commands.jpg)
+
 ## [TODO](https://github.com/Wanty5883/Titanfall2/wiki/TODO)
 # [Special Thanks](https://github.com/Wanty5883/Titanfall2/wiki/Special-thanks)
 A list of great people who helped me around this GitHub repository.
