@@ -12,7 +12,7 @@
     * [Power shot heat color](https://github.com/Wanty5883/Titanfall2/wiki/Predator-Canon-Power-Shot-heat-color)
     * [Sword block color](https://github.com/Wanty5883/Titanfall2/wiki/Sword-Block-Color)
     * [Vortex shield color](https://github.com/Wanty5883/Titanfall2/wiki/Vortex-Shield-Color)
-    * [Weapon heat color](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color)
+    * [Weapon heat effect](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color)
   * Texture
     * [Ejection explosion](https://github.com/Wanty5883/Titanfall2/wiki/Titan-Ejection-Explosion-Color)
     * [Grapple & Tether Trap cable](https://github.com/Wanty5883/Titanfall2/wiki/Grapple-&-Tether-Trap-cable-texture)
