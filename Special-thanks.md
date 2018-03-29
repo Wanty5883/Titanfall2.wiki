@@ -2,7 +2,7 @@ I hope this guide will give more lifetime to the game for some players, I really
 
 I would like to give a special thanks to:
 
-**Norkkom** & **Exrill** for contribute a lot to this wiki. They both helped a lot !
+**Norkkom** & **Exrill** for contributing a lot to this wiki. They both helped a lot !
 
 **Noobie** for testing stuff for me
 
