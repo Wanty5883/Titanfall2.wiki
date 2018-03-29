@@ -24,7 +24,7 @@
     * [Information color](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color)
 ### Premade
 * Titans
-  * [Ion](https://github.com/Wanty5883/Titanfall2/wiki/Laser-Shot-%23Premade)
+  * [Ion](https://github.com/Wanty5883/Titanfall2/wiki/Ion-%23Premade)
 ### **Commands**
 ### [**Contact**](https://github.com/Wanty5883/Titanfall2/wiki/Contact)
 ### [**Special Thanks**](https://github.com/Wanty5883/Titanfall2/wiki/Special-thanks)
