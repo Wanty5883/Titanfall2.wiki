@@ -90,13 +90,13 @@ Open the file `mp_titancore_laser_cannon.txt` with your text editor.
 
 Find and replace the following values in your file. **Note:** Do not copy paste this entire code block into your original file, replace string by string or you might resolve with a none working file.
 ```
-"sustained_laser_effect_1p"						"P_wpn_charge_tool_beam"
-"sustained_laser_effect_3p"						"P_wpn_charge_tool_beam"
-"sustained_laser_impact_effect"					"dissolve_CH_arcs"
+"sustained_laser_effect_1p"				"P_wpn_charge_tool_beam"
+"sustained_laser_effect_3p"				"P_wpn_charge_tool_beam"
+"sustained_laser_impact_effect"				"dissolve_CH_arcs"
 ```
 ```
-"tracer_effect"   								"P_arcwave_exp_charged"
-"impact_effect_table" 							"P_arcwave_exp_charged"
+"tracer_effect"						"P_arcwave_exp_charged"
+"impact_effect_table"					"P_arcwave_exp_charged"
 ```
 
 </details>
