@@ -15,6 +15,10 @@ This page refers to a list of the different values and how to use them for the w
 This page refers to a list of the different values and information around color editing and texture editing. Below that category there are "how to" guides. The different guides will refer to the ["Color & Texture info"](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info) page when need precise information or process is needed.
 
 
+# Premade
+For lazy people who just wanna pickup what look good and use it. Check in the sidebar you will have the list of the different premade guide listed bellow "Premade" in the different category.
+
+
 # Commands
 ![](https://raw.githubusercontent.com/Wanty5883/Titanfall2/master/picture/TF2%20Commands.jpg)
 
