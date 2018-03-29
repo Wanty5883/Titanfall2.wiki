@@ -121,7 +121,7 @@ $layercolor2 "[2 0 2]" //Pink
 	"srcVar1" "$one"
 	"srcVar2" "$ClipAmmoFraction"
 	"resultVar" "$alpha"
-		}
+}
 ```
 
 ### Ion Splitter Rifle example
