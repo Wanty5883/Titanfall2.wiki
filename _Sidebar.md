@@ -5,8 +5,6 @@
 * [Weapon config info](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-info)
   * [Crosshair](https://github.com/Wanty5883/Titanfall2/wiki/Crosshair)
   * [Weapon config #Effect](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-config-%23Effect)
-  * Premade
-    * [Laser shot](https://github.com/Wanty5883/Titanfall2/wiki/Laser-Shot-%23Premade)
 * [Material & Texture info](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info)
   * Material
     * [Power shot heat color](https://github.com/Wanty5883/Titanfall2/wiki/Predator-Canon-Power-Shot-heat-color)
@@ -24,6 +22,9 @@
 * Menus
   * Networks
     * [Information color](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color)
+### Premade
+* Titans
+  * [Ion](https://github.com/Wanty5883/Titanfall2/wiki/Laser-Shot-%23Premade)
 ### **Commands**
 ### [**Contact**](https://github.com/Wanty5883/Titanfall2/wiki/Contact)
 ### [**Special Thanks**](https://github.com/Wanty5883/Titanfall2/wiki/Special-thanks)
