@@ -2,6 +2,10 @@
 * [VMT & VTF](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info#vmt--vtf)
   * [VMT](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info#vmt)
     * [$layercolor](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info#layercolor)
+    * [$texture2 & $basetexture](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info#texture2--basetexture)
+      * [texturescrollrate](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info#texturescrollrate)
+      * [texturescale](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info#texturescale)
+    * [$allowoverbright](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info#allowoverbright)
   * [VTF](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info#vtf)
     * [How to edit animated texture color](https://github.com/Wanty5883/Titanfall2/wiki/Color-&-Texture-Info#how-to-edit-animated-texture-color)
 
