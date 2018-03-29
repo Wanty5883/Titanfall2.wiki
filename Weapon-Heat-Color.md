@@ -3,8 +3,14 @@
 * [Unpacking](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color#unpacking)
 * [Editing](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color#editing)
   * [LSTAR](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color#lstar)
+    * [LSTAR example]()
   * [Charge Rifle](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color#charge-rifle)
+    * [Charge Rifle example]()
   * [Northstar Railgun](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color#northstar-railgun)
+    [Northstar Railgun example]()
+  * [Ion Splitter Rifle](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color#ion-splitter-rifle)
+    * [Ion Splitter Rifle continuous heat effect]()
+    * [Ion Splitter Rifle example]()
 * [Repacking](https://github.com/Wanty5883/Titanfall2/wiki/Weapon-Heat-Color#repacking)
 
 
@@ -92,6 +98,31 @@ That's the line you need to uncomment. Be sure to not uncomment `//Get the Fract
 }
 ```
 After doing this the heat effect is now enable on the Splitter Rifle.
+
+### Ion Splitter Rifle continuous heat effect
+On the Splitter Rifle is possible to get continuous heat effect.
+
+I would recommend thoose heat effect texture who look really nice on the Splitter Rifle.
+* `particle\energy\energy_burn_loop`
+* `particle\blood\blood_anim_spray`
+Then change the following values, they are my own sample. Do not copy paste this code block in your VMT file, the value in this code block are only the edited values, make sure to replace each one of them into your material file.
+```
+"$texture2" "particle\energy\energy_burn_loop"
+$allowoverbright 3 //Increase the brightness of the heat effect
+
+$layercolor2 "[2 0 2]" //Pink
+
+"texturescrollrate" "-0.20"
+"texturescale"	.50
+
+//invert the fraction
+"Multiply" //This value make the heat effect continuous
+{
+	"srcVar1" "$one"
+	"srcVar2" "$ClipAmmoFraction"
+	"resultVar" "$alpha"
+		}
+```
 
 ### Ion Splitter Rifle example
 [Here](https://gfycat.com/ImprobableGrimCamel)
