@@ -24,6 +24,7 @@
     * [Information color](https://github.com/Wanty5883/Titanfall2/wiki/Network-information-color)
 ### Premade
 * Titans
+  * Northstar - SOON
   * [Ion](https://github.com/Wanty5883/Titanfall2/wiki/Ion-%23Premade)
 ### **Commands**
 ### [**Contact**](https://github.com/Wanty5883/Titanfall2/wiki/Contact)
