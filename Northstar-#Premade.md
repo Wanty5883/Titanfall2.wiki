@@ -109,12 +109,12 @@ Find and replace the following values in your file. **Note:** Do not copy paste 
 This will change the cluster icon to the one from Frontier Defense.
 The cluster missile animation will change to the twin cluter tier mod from Frontier Defense.
 ```
-"hud_icon"			"rui/menu/fd_menu/upgrade_northstar_twin_cluster_hud"
-"viewmodel"   			"models/weapons/titan_raptor_rocket_pod/atpov_titan_raptor_rocket_pod_core.mdl"
+"hud_icon"		"rui/menu/fd_menu/upgrade_northstar_twin_cluster_hud"
+"viewmodel"		"models/weapons/titan_raptor_rocket_pod/atpov_titan_raptor_rocket_pod_core.mdl"
 ```
 This change the cluster missile projectile to the gravity vortex, which is the theme of this Northstar theme.
 ```
-"projectile_trail_effect_0" 						"P_wpn_grenade_gravity"
+"projectile_trail_effect_0"			"P_wpn_grenade_gravity"
 ```
 </details>
 
@@ -152,9 +152,9 @@ Change the projectile to the EPG one and changeed the impact to the arc launcher
 ```
 Changed the core sound to a soft "energy" one (that point is purely personnal taste) only for first person.
 ```
-"fire_sound_1_player_1p"				"ShoulderRocket_Homing_Fire_1P"
-"fire_sound_1_player_3p"				"weapon_titan_flightcore_rocket_fire_3p"
-"fire_sound_2"						"Weapon_bulletCasings.Bounce"
+"fire_sound_1_player_1p"			"ShoulderRocket_Homing_Fire_1P"
+"fire_sound_1_player_3p"			"weapon_titan_flightcore_rocket_fire_3p"
+"fire_sound_2"					"Weapon_bulletCasings.Bounce"
 ```
 
 <details>
@@ -221,9 +221,6 @@ Thoose values make the tether trap this electric effect.
 "projectile_trail_effect_0"			"P_wpn_arcball_trail_amp"
 ```
 
-```
-
-```
 </details>
 
 ***
