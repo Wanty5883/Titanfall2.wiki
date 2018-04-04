@@ -10,6 +10,7 @@ In thoose "guide" called premade I will consider that you know how to proprely s
 <details>
 <summary>Guide here</summary>
 <br>
+
 # Editing
 To get this laser core, you will need to edit 2 differents files who are in different location. No specific software exept your text editor.
 
