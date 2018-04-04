@@ -1,3 +1,6 @@
+# Preparation
+In thoose "guide" called premade I will consider that you know how to proprely setup / start modding your game. If it's not your case you must read the "General info", refer to this [link](https://github.com/Wanty5883/Titanfall2/wiki#general-info)
+
 # Set
 
 ## Northstar - Gravity
