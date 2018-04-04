@@ -84,7 +84,7 @@ void function OnAbilityEnd_LaserCannon( entity weapon )
 
 ## File 2
 For the second file you need to edit, go to this location
-> englishclient_mp_common.bsp.pak000_dir.vpk - Copie (2)\scripts\weapons
+> englishclient_mp_common.bsp.pak000_dir.vpk\scripts\weapons
 
 Open the file `mp_titancore_laser_cannon.txt` with your text editor.
 
