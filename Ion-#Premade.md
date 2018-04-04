@@ -1,6 +1,8 @@
 # Preparation
 In thoose "guide" called premade I will consider that you know how to proprely setup / start modding your game. If it's not your case you must read the "General info", refer to this [link](https://github.com/Wanty5883/Titanfall2/wiki#general-info)
 
+Any suggestion are welcome, you can submit your request / idea on NS Discord or even if you made your own premade weapon / set. You can reach me via [contact](https://github.com/Wanty5883/Titanfall2/wiki/Contact) details.
+
 
 # Laser core
 
