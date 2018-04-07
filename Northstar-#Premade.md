@@ -252,8 +252,8 @@ Find and replace the following values in your file. **Note:** Do not copy paste 
 ```
 "projectile_trail_effect_0"				"P_grenade_thermite_trail"
 "projectile_trail_effect_1"				"P_wpn_meteor_trail"
-"projectile_trail_effect_2"				"P_wpn_meteor_exp_amp
-"impact_effect_table" 						"titan_meteor""
+"projectile_trail_effect_2"				"P_wpn_meteor_exp_amp"
+"impact_effect_table" 					"titan_meteor"
 ```
 ```
 "fx_muzzle_flash_view"					"wpn_muzzleflash_40mm_fp"
