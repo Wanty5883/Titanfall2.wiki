@@ -10,7 +10,9 @@ To use this cfg file you should add the file to this location
 
 And add this command in Origin Titanfall 2 launch option (check Google for that). Add this command to run the cfg file `+exec "custom.cfg"`
 
-This is my full Origin launch option commands `+m_rawinput 1 -novid +exec "custom.cfg" -windowed -noborder`
+This is my full Origin launch option commands
+
+`+m_rawinput 1 -novid +exec "custom.cfg" -windowed -noborder`
 
 #Features
 
