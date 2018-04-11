@@ -20,7 +20,7 @@ For lazy people who just wanna pickup what look good and use it. Check in the si
 
 
 # [Commands](https://github.com/Wanty5883/Titanfall2/wiki/Commands)
-![](https://raw.githubusercontent.com/Wanty5883/Titanfall2/master/picture/TF2%20Commands.jpg)
+[![Commands](https://raw.githubusercontent.com/Wanty5883/Titanfall2/master/picture/TF2%20Commands.jpg)](https://github.com/Wanty5883/Titanfall2/wiki/Commands)
 
 ## [TODO](https://github.com/Wanty5883/Titanfall2/wiki/TODO)
 # [Special Thanks](https://github.com/Wanty5883/Titanfall2/wiki/Special-thanks)
