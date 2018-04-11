@@ -14,7 +14,7 @@ This is my full Origin launch option commands
 
 `+m_rawinput 1 -novid +exec "custom.cfg" -windowed -noborder`
 
-#Features
+# Features
 
 * General improvement for the game.
 * By default change the sky and sun light level to darker
