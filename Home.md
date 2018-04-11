@@ -19,7 +19,7 @@ This page refers to a list of the different values and information around color 
 For lazy people who just wanna pickup what look good and use it. Check in the sidebar you will have the list of the different premade guide listed bellow "Premade" in the different category.
 
 
-# Commands
+# [Commands](https://github.com/Wanty5883/Titanfall2/wiki/Commands)
 ![](https://raw.githubusercontent.com/Wanty5883/Titanfall2/master/picture/TF2%20Commands.jpg)
 
 ## [TODO](https://github.com/Wanty5883/Titanfall2/wiki/TODO)
