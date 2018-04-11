@@ -26,6 +26,6 @@
 * Titans
   * [Northstar](https://github.com/Wanty5883/Titanfall2/wiki/Northstar-%23Premade)
   * [Ion](https://github.com/Wanty5883/Titanfall2/wiki/Ion-%23Premade)
-### **Commands**
+### [**Commands**](https://github.com/Wanty5883/Titanfall2/wiki/Commands)
 ### [**Contact**](https://github.com/Wanty5883/Titanfall2/wiki/Contact)
 ### [**Special Thanks**](https://github.com/Wanty5883/Titanfall2/wiki/Special-thanks)
