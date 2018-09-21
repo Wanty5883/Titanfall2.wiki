@@ -196,6 +196,7 @@ Find that code block to get where is the tracers code part.
 "impact_effect_table" 							"titan_bullet"
 ```
 You can have different value between normal and amped mode on each weapon config file.
+Impact_effect_table accept other type of values, like tracers.
 #### Impact example
 
 #### Impact value
